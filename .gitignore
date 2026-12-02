@@ -1,0 +1,10 @@
+node_modules/
+.env*
+!.env.example
+.local/
+output/
+# Additional local product photos are not source assets.
+/图片5.jpg
+/黑色耳机.jpg
+.DS_Store
+*.log
