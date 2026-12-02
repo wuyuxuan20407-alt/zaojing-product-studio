@@ -1,0 +1,20 @@
+{
+  "name": "zaojing-product-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "造景 · 原生商品图 Chatflow 工作台",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env.local server.mjs",
+    "start": "node --env-file=.env.local server.mjs",
+    "configure": "node scripts/configure-key.mjs",
+    "check": "node --check server.mjs && node --check lib/dify.mjs && node --check lib/images.mjs && node --check public/app.js && node --check public/compress.js"
+  },
+  "dependencies": {
+    "heic-to": "1.6.7",
+    "sharp": "0.35.6"
+  }
+}
